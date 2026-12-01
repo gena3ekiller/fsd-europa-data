@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-11-27T21:18:09Z",
+  "lastUpdated": "2026-12-01T02:05:22Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,26 @@
   ],
   "news": [
     {
+      "id": "auto-20261130-384030232",
+      "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
+      "date": "2026-11-30",
+      "source": "Teslarati",
+      "summary": "Tesla Full Self-Driving version 15 has been out for a couple weeks now, and there is enough information out there from others, along with my own personal experiences, that shows the suite has some good and some bad tendencies. However, it is important to note that early versions of major FSD releases are usually pretty […]",
+      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-good-bad-review/",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
+      "id": "auto-20261130-2146400399",
+      "title": "EU Says Tesla FSD Approval Vote ‘Likely’ in December",
+      "date": "2026-11-30",
+      "source": "Not a Tesla App",
+      "summary": "The EU is preparing a draft decision on Tesla Assisted Driving that will likely go before member states on December 15.",
+      "url": "https://www.notateslaapp.com/news/5107/eu-says-tesla-fsd-approval-vote-likely-in-december",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261127-9743059685",
       "title": "EU Shares Agenda for Tesla FSD Meeting With Possible Vote",
       "date": "2026-11-27",
@@ -1622,26 +1642,6 @@
       "source": "Electrek",
       "summary": "Tesla spent months pushing the Dutch vehicle regulator RDW to scale back its review of “Full Self-Driving (Supervised),” including disputing a €365,000 bill, according to emails obtained by Reuters. RDW later approved the system and is now asking the EU to do the same. That Dutch approval is the foundation of Tesla’s entire FSD push in Europe. Eight EU countries now allow the system, and a bloc-wide vote could come…",
       "url": "https://electrek.co/2026/10/08/tesla-fsd-europe-rdw-pressure-reuters/",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261008-1073867736",
-      "title": "Tesla Renames FSD to ‘Tesla Assisted Driving’ in Europe",
-      "date": "2026-10-08",
-      "source": "Not a Tesla App",
-      "summary": "Tesla now calls FSD (Supervised) ‘Tesla Assisted Driving’ in Europe, meeting one of Germany’s conditions for backing EU-wide approval in an upcoming vote",
-      "url": "https://www.notateslaapp.com/news/4794/tesla-renames-fsd-to-tesla-assisted-driving-in-europe",
-      "countryISO": "DE",
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261007-8971503466",
-      "title": "Tesla Updates FSD v14.3.11 Release Notes (Update 2026.33.5)",
-      "date": "2026-10-07",
-      "source": "Not a Tesla App",
-      "summary": "We take a look at the release notes and what's new in Tesla update 2026.33.5.",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.33.5/release-notes",
       "countryISO": null,
       "sourceKind": "news"
     }
