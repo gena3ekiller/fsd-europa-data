@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-01T02:05:22Z",
+  "lastUpdated": "2026-12-03T07:23:32Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261203-5349927841",
+      "title": "Tesla FSD v15.0.2 Release Notes",
+      "date": "2026-12-03",
+      "source": "Not a Tesla App",
+      "summary": "We take a look at the release notes and what's new in Tesla update 2026.38.6.12.",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261130-384030232",
       "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
       "date": "2026-11-30",
@@ -1633,16 +1643,6 @@
       "summary": "Tesla’s driver-assistance package is now called “Tesla Assisted Driving” in Europe. The company’s German website no longer mentions “Full Self-Driving,” and the old address now redirects to a new “Tesla Assisted Driving” page. The rename follows Germany’s Transport Ministry calling the FSD name misleading, and it’s part of a deal that has Berlin backing Tesla’s push for EU-wide approval. more…",
       "url": "https://electrek.co/2026/10/09/tesla-fsd-renamed-tesla-assisted-driving-europe/",
       "countryISO": "DE",
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261008-800920012",
-      "title": "Tesla leaned on Dutch regulator to ease its FSD review, emails show",
-      "date": "2026-10-08",
-      "source": "Electrek",
-      "summary": "Tesla spent months pushing the Dutch vehicle regulator RDW to scale back its review of “Full Self-Driving (Supervised),” including disputing a €365,000 bill, according to emails obtained by Reuters. RDW later approved the system and is now asking the EU to do the same. That Dutch approval is the foundation of Tesla’s entire FSD push in Europe. Eight EU countries now allow the system, and a bloc-wide vote could come…",
-      "url": "https://electrek.co/2026/10/08/tesla-fsd-europe-rdw-pressure-reuters/",
-      "countryISO": null,
       "sourceKind": "news"
     }
   ],
