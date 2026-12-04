@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-03T07:23:32Z",
+  "lastUpdated": "2026-12-04T07:56:26Z",
   "countries": [
     {
       "id": "US",
@@ -1256,6 +1256,16 @@
       "sourceKind": "news"
     },
     {
+      "id": "auto-20261203-1118897206",
+      "title": "Musk: Tesla Has 1.7M FSD Customers, EU Approval Likely This Month",
+      "date": "2026-12-03",
+      "source": "Not a Tesla App",
+      "summary": "Musk says Tesla has over 1.7 million FSD customers and expects EU and China approval this month.",
+      "url": "https://www.notateslaapp.com/news/5126/musk-tesla-has-17m-fsd-customers-eu-approval-this-month",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261130-384030232",
       "title": "Tesla Full Self-Driving v15.0.1: the good and the bad",
       "date": "2026-11-30",
@@ -1633,16 +1643,6 @@
       "summary": "Tesla now officially calls its original Summon ‘Dumb Summon’ in Europe, as Enhanced Autopilot becomes Tesla Assisted Driving Basic at €99/month",
       "url": "https://www.notateslaapp.com/news/4806/tesla-officially-renames-original-summon-feature",
       "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261009-1770413509",
-      "title": "Tesla drops ‘Full Self-Driving’ name in Europe after Germany pushback",
-      "date": "2026-10-09",
-      "source": "Electrek",
-      "summary": "Tesla’s driver-assistance package is now called “Tesla Assisted Driving” in Europe. The company’s German website no longer mentions “Full Self-Driving,” and the old address now redirects to a new “Tesla Assisted Driving” page. The rename follows Germany’s Transport Ministry calling the FSD name misleading, and it’s part of a deal that has Berlin backing Tesla’s push for EU-wide approval. more…",
-      "url": "https://electrek.co/2026/10/09/tesla-fsd-renamed-tesla-assisted-driving-europe/",
-      "countryISO": "DE",
       "sourceKind": "news"
     }
   ],
