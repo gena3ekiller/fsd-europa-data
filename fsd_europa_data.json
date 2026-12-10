@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-08T02:01:02Z",
+  "lastUpdated": "2026-12-10T03:03:18Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,26 @@
   ],
   "news": [
     {
+      "id": "auto-20261209-2321620306",
+      "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
+      "date": "2026-12-09",
+      "source": "Teslarati",
+      "summary": "Tesla has started expanding Full Self-Driving (Supervised) v15 across the United States after an initial Early Access wave that began on November 21. CEO Elon Musk previously stated that the version would reach wide release in December, timed with the launch of the 2026 Holiday Update. The current build of FSD v15.0.3 has started to […]",
+      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-reality-view-begins-wide-u-s-rollout/",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
+      "id": "auto-20261209-1879218443",
+      "title": "Tesla just got its biggest hint that Full Self-Driving will get its elusive EU approval",
+      "date": "2026-12-09",
+      "source": "Teslarati",
+      "summary": "Tesla just got its biggest hint from German Transport Minister Steffen Bilger that the company will receive its elusive bloc-wide approval for Full Self-Driving operation in the EU. Tesla has been getting individual approvals in various countries in Europe, but through the Dutch RDW. This EU-wide approval would spell a massive advancement in FSD’s availability […]",
+      "url": "https://www.teslarati.com/tesla-biggest-hint-full-self-driving-get-elusive-eu-approval/",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261207-5198218616",
       "title": "Tesla Starts Rolling Out FSD v14.3.13 in Europe",
       "date": "2026-12-07",
@@ -1622,26 +1642,6 @@
       "source": "Not a Tesla App",
       "summary": "We take a look at the release notes and what's new in Tesla update 2026.38.5.10.",
       "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.10/release-notes",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261017-5988339546",
-      "title": "Why the New Tesla Roadster Won’t Get Full FSD",
-      "date": "2026-10-17",
-      "source": "Not a Tesla App",
-      "summary": "The new Tesla Roadster has the cameras for FSD, but its design and expected low sales mean owners will only get a limited version of the software",
-      "url": "https://www.notateslaapp.com/news/4842/why-the-new-tesla-roadster-wont-get-full-fsd",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261016-1780491451",
-      "title": "Slovakia Becomes 9th European Country to Approve Tesla FSD",
-      "date": "2026-10-16",
-      "source": "Not a Tesla App",
-      "summary": "Tesla Europe says FSD is now approved in Slovakia with a rollout coming soon, bringing the number of approving European countries to nine.",
-      "url": "https://www.notateslaapp.com/news/4838/slovakia-becomes-9th-european-country-to-approve-tesla-fsd",
       "countryISO": null,
       "sourceKind": "news"
     }
