@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-10T03:03:18Z",
+  "lastUpdated": "2026-12-13T21:39:03Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261212-4995436454",
+      "title": "Tesla Update 2026.44.25 Release Notes (Holiday Update)",
+      "date": "2026-12-12",
+      "source": "Not a Tesla App",
+      "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.25.",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25/release-notes",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261209-2321620306",
       "title": "Tesla Full Self-Driving v15 with Reality View begins wide U.S. rollout",
       "date": "2026-12-09",
@@ -1632,16 +1642,6 @@
       "source": "Not a Tesla App",
       "summary": "We take a look at the release notes and what's new in Tesla update 2026.38.5.5.",
       "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.5/release-notes",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261020-9714794396",
-      "title": "Tesla FSD v14.3.13 and FSD v14.3 Lite Release Notes (Update 2026.38.5.10)",
-      "date": "2026-10-20",
-      "source": "Not a Tesla App",
-      "summary": "We take a look at the release notes and what's new in Tesla update 2026.38.5.10.",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.10/release-notes",
       "countryISO": null,
       "sourceKind": "news"
     }
