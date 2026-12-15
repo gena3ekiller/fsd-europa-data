@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-14T14:08:17Z",
+  "lastUpdated": "2026-12-15T13:57:08Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,26 @@
   ],
   "news": [
     {
+      "id": "auto-20261215-6032241593",
+      "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
+      "date": "2026-12-15",
+      "source": "Electrek",
+      "summary": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval today. It took eight months from the Dutch regulator’s provisional approval in April. And Tesla had to rename the system, cut its speed margin from 50% to 10% over the limit, and tighten driver monitoring to get there. more…",
+      "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
+      "id": "auto-20261214-7340270369",
+      "title": "Tesla App 4.63.5: Play Music Through App, Upload Decals, Game Controller, Unreal Visuals and More",
+      "date": "2026-12-14",
+      "source": "Not a Tesla App",
+      "summary": "We take a look at the release notes and what's new in Tesla app update 4.63.5.",
+      "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.63.5/release-notes",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261213-8441506752",
       "title": "Tesla FSD V15.1.1 With Holiday Update Release Notes (2026.44.25.6)",
       "date": "2026-12-13",
@@ -1622,26 +1642,6 @@
       "source": "Electrek",
       "summary": "Rivian wants to rebuild the roads its customers drive as 3D test worlds for its self-driving system, and it just bought a 15-person UK startup called Third Dimension to do it, as first reported by TechCrunch . The startup was founded in 2024 by a former Tesla Autopilot simulation engineer and a veteran of Wayve’s neural simulator team. Rivian didn’t say what it paid. more…",
       "url": "https://electrek.co/2026/10/23/rivian-third-dimension-acquisition-self-driving-simulation/",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261023-3485038042",
-      "title": "Tesla App Update 4.62: iPad Support, FSD Referral Rewards, X Money Support and More",
-      "date": "2026-10-23",
-      "source": "Not a Tesla App",
-      "summary": "We take a look at the release notes and what's new in Tesla app update 4.62.0.",
-      "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.62.0/release-notes",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261022-4284362617",
-      "title": "Tesla is building its own maps to fix Navigation issues",
-      "date": "2026-10-22",
-      "source": "Teslarati",
-      "summary": "Tesla revealed plans to develop its own maps internally to fix Navigation issues and give owners more control over their routing. On the company’s Q3 2026 Earnings Call, a question was asked about FSD Navigation issues, particularly speed limit recognition, parking, and routing. These are issues that surface from version to version and seem to […]",
-      "url": "https://www.teslarati.com/tesla-building-its-own-maps-fix-navigation-issues/",
       "countryISO": null,
       "sourceKind": "news"
     }
