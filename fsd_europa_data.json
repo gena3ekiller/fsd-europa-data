@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-15T13:57:08Z",
+  "lastUpdated": "2026-12-16T08:34:54Z",
   "countries": [
     {
       "id": "US",
@@ -1246,12 +1246,42 @@
   ],
   "news": [
     {
+      "id": "auto-20261215-6131928735",
+      "title": "Tesla FSD Approved Across the EU, Rollout Starts in January",
+      "date": "2026-12-15",
+      "source": "Not a Tesla App",
+      "summary": "EU countries voted to approve Tesla Assisted Driving across the bloc. Rollout starts once the Commission publishes its decision in January.",
+      "url": "https://www.notateslaapp.com/news/5204/tesla-fsd-approved-across-the-eu-rollout-starts-in-january",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261215-6032241593",
       "title": "Tesla wins EU-wide approval vote for Assisted Driving, formerly ‘FSD’",
       "date": "2026-12-15",
       "source": "Electrek",
       "summary": "Tesla Assisted Driving, the system Tesla sells as “Full Self-Driving (Supervised)” in the US, can now come to all 27 EU countries after member states voted in favor of an EU-wide approval today. It took eight months from the Dutch regulator’s provisional approval in April. And Tesla had to rename the system, cut its speed margin from 50% to 10% over the limit, and tighten driver monitoring to get there. more…",
       "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
+      "id": "auto-20261215-4723950453",
+      "title": "Musk: Tesla FSD Approval in the U.K. ‘Probably’ Coming by March 2027",
+      "date": "2026-12-15",
+      "source": "Not a Tesla App",
+      "summary": "Musk says FSD will “probably” be approved in the U.K. by early 2027. Here’s why the EU approval doesn’t automatically cover Britain.",
+      "url": "https://www.notateslaapp.com/news/5206/musk-tesla-fsd-approval-in-the-uk-probably-coming-by-march-2027",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
+      "id": "auto-20261215-4361557668",
+      "title": "Tesla FSD V15.1.2 With Holiday Update Release Notes (2026.44.25.7)",
+      "date": "2026-12-15",
+      "source": "Not a Tesla App",
+      "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.25.7.",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.7/release-notes",
       "countryISO": null,
       "sourceKind": "news"
     },
@@ -1612,36 +1642,6 @@
       "source": "Not a Tesla App",
       "summary": "Tesla Europe says FSD is approved in Latvia with a rollout coming soon, making it the 10th EU country and 18th market worldwide to approve it.",
       "url": "https://www.notateslaapp.com/news/4902/latvia-becomes-10th-eu-country-to-approve-tesla-fsd",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261024-9323931870",
-      "title": "Tesla FSD v14.3.13 & FSD v14.3 Lite Release Notes (Update 2026.38.5.10)",
-      "date": "2026-10-24",
-      "source": "Not a Tesla App",
-      "summary": "We take a look at the release notes and what's new in Tesla update 2026.38.5.11.",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.38.5.11/release-notes",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261024-1041919575",
-      "title": "Tesla Updates App Again, Introduces Fixes to iPad, iPhone Duo and Android Foldables",
-      "date": "2026-10-24",
-      "source": "Not a Tesla App",
-      "summary": "We take a look at the release notes and what's new in Tesla app update 4.62.3.",
-      "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.62.3/release-notes",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261023-4684309630",
-      "title": "Rivian buys startup to turn 400,000 daily clips into 3D sims",
-      "date": "2026-10-23",
-      "source": "Electrek",
-      "summary": "Rivian wants to rebuild the roads its customers drive as 3D test worlds for its self-driving system, and it just bought a 15-person UK startup called Third Dimension to do it, as first reported by TechCrunch . The startup was founded in 2024 by a former Tesla Autopilot simulation engineer and a veteran of Wayve’s neural simulator team. Rivian didn’t say what it paid. more…",
-      "url": "https://electrek.co/2026/10/23/rivian-third-dimension-acquisition-self-driving-simulation/",
       "countryISO": null,
       "sourceKind": "news"
     }
