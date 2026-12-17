@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-16T08:34:54Z",
+  "lastUpdated": "2026-12-17T05:53:43Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261217-1304618767",
+      "title": "Musk: Tesla to Make FSD Trials Start on the Latest Version",
+      "date": "2026-12-17",
+      "source": "Not a Tesla App",
+      "summary": "Musk says Tesla will make sure FSD trials start on the latest version after a new user got FSD v12 when starting a trial.",
+      "url": "https://www.notateslaapp.com/news/5209/musk-tesla-to-make-fsd-trials-start-on-the-latest-version",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261215-6131928735",
       "title": "Tesla FSD Approved Across the EU, Rollout Starts in January",
       "date": "2026-12-15",
@@ -1632,16 +1642,6 @@
       "source": "Not a Tesla App",
       "summary": "Tesla app version 4.62.0 includes code for X Money support, letting owners pay for Supercharging, FSD, and Tesla Shop items through X’s payment platform",
       "url": "https://www.notateslaapp.com/news/4907/tesla-app-to-add-x-money-support-for-payments",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261026-6200670253",
-      "title": "Latvia Becomes 10th EU Country to Approve Tesla FSD",
-      "date": "2026-10-26",
-      "source": "Not a Tesla App",
-      "summary": "Tesla Europe says FSD is approved in Latvia with a rollout coming soon, making it the 10th EU country and 18th market worldwide to approve it.",
-      "url": "https://www.notateslaapp.com/news/4902/latvia-becomes-10th-eu-country-to-approve-tesla-fsd",
       "countryISO": null,
       "sourceKind": "news"
     }
