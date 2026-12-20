@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-18T21:59:37Z",
+  "lastUpdated": "2026-12-20T05:02:51Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261220-2351981229",
+      "title": "Tesla app gives Cybercab owners a Banish style drop off",
+      "date": "2026-12-20",
+      "source": "Teslarati",
+      "summary": "Tesla app version 4.64.0 adds Cybercab support and reveals a Banish style drop off flow.",
+      "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261218-9235384305",
       "title": "Tesla looks to expand Robotaxi to Switzerland",
       "date": "2026-12-18",
@@ -1633,16 +1643,6 @@
       "summary": "The Dutch RDW approved a new name for Full Self-Driving, cutting its max speed offset from +50% to +10%, and more changes ahead of December’s EU vote",
       "url": "https://www.notateslaapp.com/news/4938/tesla-fsd-gets-reduced-speed-offset-more-changes-in-europe",
       "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261030-6486158168",
-      "title": "Italy Backs EU-Wide Tesla FSD Approval After Salvini Speaks With Elon Musk",
-      "date": "2026-10-30",
-      "source": "Not a Tesla App",
-      "summary": "Italy backs EU-wide Tesla FSD approval after Salvini’s conversation with Musk. See the approved markets, hardware requirements and next steps.",
-      "url": "https://www.notateslaapp.com/news/4921/italy-backs-eu-wide-tesla-fsd-approval-after-salvini-speaks-with-elon-musk",
-      "countryISO": "IT",
       "sourceKind": "news"
     }
   ],
