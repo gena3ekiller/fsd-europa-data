@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-22T00:36:54Z",
+  "lastUpdated": "2026-12-22T23:08:13Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,46 @@
   ],
   "news": [
     {
+      "id": "auto-20261222-9280475403",
+      "title": "Tesla FSD Launches in Germany Ahead of EU-Wide Rollout",
+      "date": "2026-12-22",
+      "source": "Not a Tesla App",
+      "summary": "Tesla is rolling out FSD (Supervised) in Germany after the country recognized the Dutch approval ahead of the planned EU-wide rollout in January.",
+      "url": "https://www.notateslaapp.com/news/5237/tesla-fsd-launches-in-germany-ahead-of-eu-wide-rollout",
+      "countryISO": "DE",
+      "sourceKind": "news"
+    },
+    {
+      "id": "auto-20261222-8926293224",
+      "title": "Tesla Assisted Driving gets first EU approval following bloc-wide green light",
+      "date": "2026-12-22",
+      "source": "Teslarati",
+      "summary": "Tesla Assisted Driving (TAD), the company’s driver assistance platform known as Full Self-Driving (FSD) in North America, received its first major approval today following its EU-wide green light last week. Germany is the first country to give TAD approval following the bloc-wide vote on December 15. Tesla Europe announced that the rollout of its advanced […]",
+      "url": "https://www.teslarati.com/tesla-assisted-driving-gets-first-approval-following-eu-wide-green-light-germany/",
+      "countryISO": "DE",
+      "sourceKind": "news"
+    },
+    {
+      "id": "auto-20261222-3433850743",
+      "title": "Tesla App Update 4.64 Adds Zoom Support for Visualizations, Improves Swipe Gestures and Adds Cybercab Support",
+      "date": "2026-12-22",
+      "source": "Not a Tesla App",
+      "summary": "We take a look at the release notes and what's new in Tesla app update 4.64.0.",
+      "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.64.0/release-notes",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
+      "id": "auto-20261222-2031689182",
+      "title": "Tesla FSD V15.1.4 Release Notes (2026.44.25.11)",
+      "date": "2026-12-22",
+      "source": "Not a Tesla App",
+      "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.25.11.",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.11/release-notes",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261221-4335438185",
       "title": "Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout",
       "date": "2026-12-21",
@@ -1603,46 +1643,6 @@
       "summary": "Update 2026.39.100 renames FSD to Tesla Assisted Driving in Europe and quietly cuts the max Speed Offset from +50% to +10%, resetting it each drive",
       "url": "https://www.notateslaapp.com/news/4998/tesla-update-202639100-quietly-reduces-fsdtad-max-speed-in-europe",
       "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261111-5168091434",
-      "title": "Tesla FSD Approved in Finland, Rolling Out Soon",
-      "date": "2026-11-11",
-      "source": "Not a Tesla App",
-      "summary": "Finland’s Traficom recognized the Dutch approval for Tesla Assisted Driving so owners can get used to it before winter, bringing FSD to 19 countries worldwide",
-      "url": "https://www.notateslaapp.com/news/4986/tesla-fsd-approved-in-finland-rolling-out-soon",
-      "countryISO": "FI",
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261110-147091791",
-      "title": "Tesla App 4.62.5 Update Adds Ability to Remove Vehicle Keys and More",
-      "date": "2026-11-10",
-      "source": "Not a Tesla App",
-      "summary": "We take a look at the release notes and what's new in Tesla app update 4.62.5.",
-      "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.62.5/release-notes",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261103-9528954483",
-      "title": "Tesla Full Self-Driving gets hit with some adjustments in Europe",
-      "date": "2026-11-03",
-      "source": "Teslarati",
-      "summary": "Tesla Full Self-Driving, which is now referred to in Europe as “Tesla Assisted Driving” (TAD), is getting hit with a handful of new changes at the hands of the Netherlands’ vehicle authority, the RDW (Rijksdienst voor het Wegverkeer). On 3 November, the RDW announced that it has assessed and approved a set of changes to […]",
-      "url": "https://www.teslarati.com/tesla-full-self-driving-gets-hit-with-some-adjustments-europe/",
-      "countryISO": "NL",
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261103-4168996648",
-      "title": "Tesla cuts FSD’s speed margin from 50% to 10% over the limit in Europe",
-      "date": "2026-11-03",
-      "source": "Electrek",
-      "summary": "Tesla’s driver-assistance system in Europe can no longer be set to drive 50% over the speed limit. The Netherlands’ RDW, which approved the system in April, confirmed today that it signed off on an update capping the speed margin at 10% and officially renaming “FSD Supervised” to Tesla Assisted Driving. The changes land weeks before EU member states could vote on approving the system across the bloc, and they match…",
-      "url": "https://electrek.co/2026/11/03/tesla-assisted-driving-rdw-speed-cap-10-percent-europe/",
-      "countryISO": "DE",
       "sourceKind": "news"
     }
   ],
