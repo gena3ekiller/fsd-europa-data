@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-20T05:02:51Z",
+  "lastUpdated": "2026-12-22T00:36:54Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261221-4335438185",
+      "title": "Tesla Launches FSD in Switzerland Ahead of EU-Wide Rollout",
+      "date": "2026-12-21",
+      "source": "Not a Tesla App",
+      "summary": "Tesla is rolling out FSD (Supervised) in Switzerland, its 13th European country, ahead of the EU-wide rollout expected in January.",
+      "url": "https://www.notateslaapp.com/news/5226/tesla-launches-fsd-in-switzerland-ahead-of-eu-wide-rollout",
+      "countryISO": "CH",
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261220-2351981229",
       "title": "Tesla app gives Cybercab owners a Banish style drop off",
       "date": "2026-12-20",
@@ -1633,16 +1643,6 @@
       "summary": "Tesla’s driver-assistance system in Europe can no longer be set to drive 50% over the speed limit. The Netherlands’ RDW, which approved the system in April, confirmed today that it signed off on an update capping the speed margin at 10% and officially renaming “FSD Supervised” to Tesla Assisted Driving. The changes land weeks before EU member states could vote on approving the system across the bloc, and they match…",
       "url": "https://electrek.co/2026/11/03/tesla-assisted-driving-rdw-speed-cap-10-percent-europe/",
       "countryISO": "DE",
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261103-1925802094",
-      "title": "Tesla FSD Gets Reduced Speed Offset & More Changes in Europe",
-      "date": "2026-11-03",
-      "source": "Not a Tesla App",
-      "summary": "The Dutch RDW approved a new name for Full Self-Driving, cutting its max speed offset from +50% to +10%, and more changes ahead of December’s EU vote",
-      "url": "https://www.notateslaapp.com/news/4938/tesla-fsd-gets-reduced-speed-offset-more-changes-in-europe",
-      "countryISO": null,
       "sourceKind": "news"
     }
   ],
