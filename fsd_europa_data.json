@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-23T22:57:33Z",
+  "lastUpdated": "2026-12-24T22:56:36Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261224-3456738000",
+      "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
+      "date": "2026-12-24",
+      "source": "Teslarati",
+      "summary": "Tesla has released a new video showcasing the premier feature of Full Self-Driving (Supervised) version 15.2, which is Manual Parking Spot and Parking Orientation selection, bringing closure to perhaps one of the final complaints of the suite. Parking while using Tesla Full Self-Driving has improved over the past year significantly, with instances of it parking […]",
+      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261223-3488090706",
       "title": "Tesla FSD V15.1.6 Release Notes (Update 2026.44.25.12)",
       "date": "2026-12-23",
@@ -1632,16 +1642,6 @@
       "source": "Electrek",
       "summary": "Tesla is rolling out stricter driver monitoring for its “Full Self-Driving” system in Europe, with earlier warnings, a full strike for drivers who look away during a manoeuvre, and a hands-on-wheel requirement above 130 km/h (81 mph). In the US, Tesla has spent the last year going the other way. Its CEO told owners they can text and drive on FSD, and recent US builds were tuned to nag drivers less. more…",
       "url": "https://electrek.co/2026/11/18/tesla-fsd-driver-monitoring-europe-stricter-than-us/",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261117-9492970306",
-      "title": "Tesla Update 2026.44.1 Release Notes",
-      "date": "2026-11-17",
-      "source": "Not a Tesla App",
-      "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.1.",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.1/release-notes",
       "countryISO": null,
       "sourceKind": "news"
     }
