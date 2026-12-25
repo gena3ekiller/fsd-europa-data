@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-24T22:56:36Z",
+  "lastUpdated": "2026-12-25T22:56:49Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261225-2708173707",
+      "title": "Tesla's Holiday Update Leaves an Extra Gift Under the Tree for Model S/X Owners",
+      "date": "2026-12-25",
+      "source": "Not a Tesla App",
+      "summary": "Tesla’s Holiday Update brings Paint Shop decals to the Model S and Model X, even though the release notes don’t list them.",
+      "url": "https://www.notateslaapp.com/news/5254/teslas-holiday-update-leaves-an-extra-gift-under-the-tree-for-model-sx-owners",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261224-3456738000",
       "title": "Tesla Full Self-Driving v15.2 receives Manual Parking Spot and Orientation selection",
       "date": "2026-12-24",
@@ -1632,16 +1642,6 @@
       "source": "Not a Tesla App",
       "summary": "We take a look at the release notes and what's new in Tesla app update 4.63.0.",
       "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.63.0/release-notes",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261118-6897736378",
-      "title": "Tesla toughens FSD driver monitoring in Europe while loosening it in the US",
-      "date": "2026-11-18",
-      "source": "Electrek",
-      "summary": "Tesla is rolling out stricter driver monitoring for its “Full Self-Driving” system in Europe, with earlier warnings, a full strike for drivers who look away during a manoeuvre, and a hands-on-wheel requirement above 130 km/h (81 mph). In the US, Tesla has spent the last year going the other way. Its CEO told owners they can text and drive on FSD, and recent US builds were tuned to nag drivers less. more…",
-      "url": "https://electrek.co/2026/11/18/tesla-fsd-driver-monitoring-europe-stricter-than-us/",
       "countryISO": null,
       "sourceKind": "news"
     }
