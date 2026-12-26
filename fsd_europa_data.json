@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-25T22:56:49Z",
+  "lastUpdated": "2026-12-26T21:50:59Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261226-8700612254",
+      "title": "Tesla FSD V15.2 Release Notes (Update 2026.44.25.15)",
+      "date": "2026-12-26",
+      "source": "Not a Tesla App",
+      "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.25.15.",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.15/release-notes",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261225-2708173707",
       "title": "Tesla's Holiday Update Leaves an Extra Gift Under the Tree for Model S/X Owners",
       "date": "2026-12-25",
@@ -1633,16 +1643,6 @@
       "summary": "Italy’s transport ministry has granted provisional approval to Tesla Assisted Driving, the name Tesla now uses for “Full Self-Driving (Supervised)” in Europe. Italy becomes the 12th European country to allow the system, and the first of the EU’s big markets. It also didn’t wait for Brussels. The EU committee that decides on bloc-wide recognition isn’t expected to vote until December at the earliest. more…",
       "url": "https://electrek.co/2026/11/20/tesla-fsd-italy-approval-assisted-driving/",
       "countryISO": "IT",
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261119-3097199555",
-      "title": "Tesla Updates App to 4.63: Thanksgiving Badge, Supercharger Voting and Google Maps Integration, Precondition Battery and More",
-      "date": "2026-11-19",
-      "source": "Not a Tesla App",
-      "summary": "We take a look at the release notes and what's new in Tesla app update 4.63.0.",
-      "url": "https://www.notateslaapp.com/tesla-app-updates/version/4.63.0/release-notes",
-      "countryISO": null,
       "sourceKind": "news"
     }
   ],
