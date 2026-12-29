@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-28T22:29:11Z",
+  "lastUpdated": "2026-12-29T19:58:28Z",
   "countries": [
     {
       "id": "US",
@@ -1246,6 +1246,16 @@
   ],
   "news": [
     {
+      "id": "auto-20261229-5708190422",
+      "title": "Tesla is already improving its Tap to Park feature among other complaints",
+      "date": "2026-12-29",
+      "source": "Teslarati",
+      "summary": "Tesla is already improving its Tap to Park feature, which rolled out with Full Self-Driving version 15.2 on Christmas night, Director of Engineering for FSD and Robotaxi, Phil Duan, said. Duan also indicated that there would be some speed improvements, which are pertinently targeted toward the Model Y L, as owners of that Model Y […]",
+      "url": "https://www.teslarati.com/tesla-improving-tap-to-park-feature-among-other-complaints/",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261228-7909286024",
       "title": "Tesla FSD Launches in Sweden, Coming Soon to the Middle East",
       "date": "2026-12-28",
@@ -1633,16 +1643,6 @@
       "summary": "Tesla has announced that Full Self-Driving version 15 is now rolling out, after CEO Elon Musk said earlier today that the wide rollout would occur in December. Now, Tesla is rolling out to Early Access Program (EAP) members v15’s first builds, and there are a lot of new improvements. Tesla explicitly stated that safety improvements […]",
       "url": "https://www.teslarati.com/tesla-full-self-driving-v15-rollout-begins-full-release-notes-improvements/",
       "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261120-761973493",
-      "title": "Tesla Assisted Driving (TAD) lands approval in Italy, its 12th EU country",
-      "date": "2026-11-20",
-      "source": "Teslarati",
-      "summary": "Tesla Assisted Driving (TAD), the European equivalent of the Full Self-Driving suite in the U.S., has officially landed approval to operate in Italy, the 12th European Union country to allow the suite. Italy marks a huge accomplishment for Tesla’s approval processes in Europe, as it marks the first truly major European country to give an […]",
-      "url": "https://www.teslarati.com/tesla-assisted-driving-tad-lands-approval-italy-12th-eu-country/",
-      "countryISO": "IT",
       "sourceKind": "news"
     }
   ],
