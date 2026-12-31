@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-31T06:24:08Z",
+  "lastUpdated": "2026-12-31T19:51:36Z",
   "countries": [
     {
       "id": "US",
@@ -1256,6 +1256,16 @@
       "sourceKind": "news"
     },
     {
+      "id": "auto-20261230-744178669",
+      "title": "Tesla FSD v15.2.1 Release Notes (Update 2026.44.25.16)",
+      "date": "2026-12-30",
+      "source": "Not a Tesla App",
+      "summary": "We take a look at the release notes and what's new in Tesla update 2026.44.25.16.",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.16/release-notes",
+      "countryISO": null,
+      "sourceKind": "news"
+    },
+    {
       "id": "auto-20261229-5708190422",
       "title": "Tesla is already improving its Tap to Park feature among other complaints",
       "date": "2026-12-29",
@@ -1632,16 +1642,6 @@
       "source": "Not a Tesla App",
       "summary": "We take a look at the release notes and what's new in Tesla update 2026.38.6.11.",
       "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.11/release-notes",
-      "countryISO": null,
-      "sourceKind": "news"
-    },
-    {
-      "id": "auto-20261121-4238811459",
-      "title": "Tesla Full Self-Driving v15 gets release date from Elon Musk",
-      "date": "2026-11-21",
-      "source": "Teslarati",
-      "summary": "Tesla Full Self-Driving v15 has received an official release date from CEO Elon Musk, who says the newest and most capable version of the suite will go wide in December with the 2026 Holiday Update. That means the first iterations of the suite could actually come sooner, as the Early Access Program is the initial […]",
-      "url": "https://www.teslarati.com/tesla-full-self-driving-v15-gets-release-date-elon-musk/",
       "countryISO": null,
       "sourceKind": "news"
     }
